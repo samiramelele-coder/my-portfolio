@@ -1130,7 +1130,45 @@ section {
         font-size: 13px;
     }
 
+    /* Home section */
+    .home {
+        width: 100%;
+        min-width: 0;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        padding: 60px 5%;
+    }
+
+    .home-content {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .profile-area {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profile-container {
+        width: min(250px, 80vw);
+        height: min(250px, 80vw);
+    }
+
     /* Main sections */
+    section {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
     .about,
     .skills,
     .certificates,
@@ -1145,15 +1183,20 @@ section {
     }
 
     /* Cards */
+    .about-content,
     .skills-container,
+    .projects-container,
     .certificate-container,
-    .projects-container {
-        grid-template-columns: 1fr;
+    .contact-container {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    /* Contact */
-    .contact-container {
-        grid-template-columns: 1fr;
+    .project-card,
+    .skill-card,
+    .certificate-card {
+        width: 100%;
+        min-width: 0;
     }
 
     /* Footer */
